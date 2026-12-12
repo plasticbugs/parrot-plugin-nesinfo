@@ -35,6 +35,6 @@ cvkernel_use(nesinfo)
 cvsd_use(nesinfo)
 pico_enable_stdio_usb(nesinfo 0)
 pico_enable_stdio_uart(nesinfo 0)
-cvcart_plugin(nesinfo ID parrotcart.nesinfo NAME "NES Info" VERSION 1.0.3 BY "Parrot Cart"
+cvcart_plugin(nesinfo ID parrotcart.nesinfo NAME "NES Info" VERSION 1.0.4 BY "Parrot Cart"
               HOME /NES OPENS .nes ICON src/nesinfo_icon.txt FILE_ICON src/nes_file_icon.txt
               README CART-README.md)
